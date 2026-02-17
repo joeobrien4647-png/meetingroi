@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MeetingROI - Where Productivity Goes to Thrive | Anti-Meeting Tools for Smart Teams</title>
+    <meta name="description" content="Transform your workplace productivity with MeetingROI's anti-meeting tools. Calculate meeting costs, reduce unnecessary meetings, and reclaim your team's time.">
+    <meta name="keywords" content="meeting cost calculator, reduce meetings, workplace productivity, meeting audit, async communication, team efficiency">
+    <meta property="og:title" content="MeetingROI - Where Productivity Goes to Thrive">
+    <meta property="og:description" content="Transform your workplace productivity with anti-meeting tools. Calculate meeting costs and reclaim your team's time.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://joeobrien4647-png.github.io/meetingroi/">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="MeetingROI - Where Productivity Goes to Thrive">
+    <meta name="twitter:description" content="Transform your workplace productivity with anti-meeting tools. Calculate meeting costs and reclaim your team's time.">
+    
+    <link rel="canonical" href="https://joeobrien4647-png.github.io/meetingroi/">
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+
+        .hero .tagline {
+            font-size: 1.5rem;
+            margin-bottom: 2rem;
+            opacity: 0.9;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: #ff6b6b;
+            color: white;
+            padding: 15px 30px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(255, 107, 107, 0.3);
+        }
+
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(255, 107, 107, 0.4);
+        }
+
+        /* Main Content */
+        .main-content {
+            padding: 4rem 0;
+        }
+
+        .section {
+            margin-bottom: 4rem;
+        }
+
+        .section h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            text-align: center;
+            color: #2c3e50;
+        }
+
+        .section p {
+            font-size: 1.1rem;
+            margin-bottom: 1.5rem;
+            text-align: center;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* Problem Statement */
+        .problem {
+            background: #f8f9fa;
+            padding: 3rem 0;
+            text-align: center;
+        }
+
+        .problem-stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .stat {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .stat-number {
+            font-size: 3rem;
+            font-weight: 700;
+            color: #e74c3c;
+            display: block;
+        }
+
+        .stat-text {
+            font-size: 1.1rem;
+            margin-top: 0.5rem;
+        }
+
+        /* Tools Grid */
+        .tools-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .tool-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .tool-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .tool-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            color: #2c3e50;
+        }
+
+        .tool-status {
+            display: inline-block;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+
+        .status-live {
+            background: #2ecc71;
+            color: white;
+        }
+
+        .status-coming {
+            background: #f39c12;
+            color: white;
+        }
+
+        /* Blog Section */
+        .blog-posts {
+            background: #f8f9fa;
+            padding: 4rem 0;
+        }
+
+        .posts-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .post-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .post-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            color: #2c3e50;
+        }
+
+        .post-card p {
+            text-align: left;
+            margin-bottom: 1.5rem;
+        }
+
+        .read-more {
+            color: #667eea;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .read-more:hover {
+            text-decoration: underline;
+        }
+
+        /* Footer */
+        footer {
+            background: #2c3e50;
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .hero .tagline {
+                font-size: 1.2rem;
+            }
+
+            .section h2 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="hero">
+                <h1>MeetingROI</h1>
+                <p class="tagline">Where productivity goes to thrive, not die</p>
+                <a href="https://joeobrien4647-png.github.io/meeting-cost-calculator/" class="cta-button">Calculate Your Meeting Costs</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <div class="container">
+            <section class="section">
+                <h2>The Meeting Epidemic is Killing Your Business</h2>
+                <p>Every day, millions of professionals sit through pointless meetings while real work waits. The average employee spends 23 hours per week in meetings, with 67% reporting they spend too much time in unproductive meetings.</p>
+                <p>It's time to fight back with data-driven tools that expose the true cost of meeting culture.</p>
+            </section>
+        </div>
+
+        <section class="problem">
+            <div class="container">
+                <h2>The Hidden Cost of "Just a Quick Meeting"</h2>
+                <div class="problem-stats">
+                    <div class="stat">
+                        <span class="stat-number">$37B</span>
+                        <p class="stat-text">Lost annually in the US alone due to unnecessary meetings</p>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">23hrs</span>
+                        <p class="stat-text">Average weekly meeting time per employee</p>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">67%</span>
+                        <p class="stat-text">Of employees report too many unproductive meetings</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="container">
+            <section class="section">
+                <h2>Our Anti-Meeting Arsenal</h2>
+                <p>Professional tools for managers, team leads, and operations people who are tired of watching productivity disappear into conference rooms.</p>
+                
+                <div class="tools-grid">
+                    <div class="tool-card">
+                        <h3>Meeting Cost Calculator</h3>
+                        <span class="tool-status status-live">LIVE NOW</span>
+                        <p>Calculate the real dollar cost of any meeting in seconds. Show stakeholders exactly what that "quick sync" actually costs the business.</p>
+                        <a href="https://joeobrien4647-png.github.io/meeting-cost-calculator/" class="cta-button">Use Calculator</a>
+                    </div>
+                    
+                    <div class="tool-card">
+                        <h3>Meeting Audit Templates</h3>
+                        <span class="tool-status status-coming">COMING SOON</span>
+                        <p>Systematic frameworks to evaluate which meetings add value and which ones are productivity vampires.</p>
+                    </div>
+                    
+                    <div class="tool-card">
+                        <h3>Async Communication Guides</h3>
+                        <span class="tool-status status-coming">COMING SOON</span>
+                        <p>Proven strategies to replace status meetings with efficient async communication that respects everyone's time.</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <section class="blog-posts">
+            <div class="container">
+                <h2>Learn the Anti-Meeting Playbook</h2>
+                <div class="posts-grid">
+                    <div class="post-card">
+                        <h3>How Much Do Meetings Really Cost Companies?</h3>
+                        <p>Dive deep into the hidden costs of meeting culture. From salary calculations to opportunity cost, discover why that harmless daily standup might be your biggest expense.</p>
+                        <a href="/blog/how-much-meetings-cost-companies.html" class="read-more">Read Full Analysis →</a>
+                    </div>
+                    
+                    <div class="post-card">
+                        <h3>5 Proven Ways to Reduce Meeting Time in Your Workplace</h3>
+                        <p>Actionable strategies to cut meeting time by 40% without missing important decisions. From the 25-minute default to async-first communication.</p>
+                        <a href="/blog/reduce-meeting-time-workplace.html" class="read-more">Get the Playbook →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="container">
+            <section class="section" style="text-align: center; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 4rem 2rem; border-radius: 20px; margin-top: 4rem;">
+                <h2 style="color: white;">Ready to Reclaim Your Team's Time?</h2>
+                <p style="font-size: 1.2rem; margin-bottom: 2rem;">Start with our free Meeting Cost Calculator and see exactly what your current meeting culture is costing you.</p>
+                <a href="https://joeobrien4647-png.github.io/meeting-cost-calculator/" class="cta-button" style="font-size: 1.2rem; padding: 20px 40px;">Calculate Your Meeting ROI</a>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 MeetingROI. Professional productivity tools for the anti-meeting revolution.</p>
+        </div>
+    </footer>
+
+    <!-- Schema Markup -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "MeetingROI",
+        "url": "https://joeobrien4647-png.github.io/meetingroi/",
+        "description": "Anti-meeting productivity tools for smart teams",
+        "sameAs": [
+            "https://joeobrien4647-png.github.io/meeting-cost-calculator/"
+        ]
+    }
+    </script>
+</body>
+</html>
